@@ -14,7 +14,7 @@ MINIO_BUCKET = os.getenv("MINIO_BUCKET", "steam-raw")
 GCP_PROJECT_ID = os.getenv("GCP_PROJECT_ID", "steam-pipeline-495803")
 GCP_BUCKET = os.getenv("GCP_BUCKET", "steam-pipeline-495803-data-lake")
 
-os.environ["GOOGLE_APPLICATION_CREDENTIALS"] = "/workspaces/steam-pipeline/terraform/steam-pipeline-495803-262587654e97.json"
+os.environ["GOOGLE_APPLICATION_CREDENTIALS"] = "/opt/airflow/credentials/credentials.json"
 
 def read_from_minio(filename):
     client = Minio(MINIO_ENDPOINT, access_key=MINIO_ACCESS_KEY, secret_key=MINIO_SECRET_KEY, secure=False)

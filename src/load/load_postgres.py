@@ -13,8 +13,8 @@ MINIO_SECRET_KEY = os.getenv("MINIO_SECRET_KEY", "minioadmin")
 MINIO_BUCKET = os.getenv("MINIO_BUCKET", "steam-raw")
 
 DB_CONFIG = {
-    "host": "localhost",
-    "port": 5434,
+    "host": "postgres",
+    "port": 5432,
     "database": "airflow",
     "user": "airflow",
     "password": "airflow"
